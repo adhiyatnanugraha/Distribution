@@ -1,0 +1,267 @@
+Active,Code,Description,Mode,ContainerType,IATAClass,TEU
+Y,20GP,Twenty foot general purpose,SEA,DRY,,1
+Y,20OT,Twenty foot open top,SEA,TOP,,1
+Y,40GP,Forty foot general purpose,SEA,DRY,,2
+Y,40HC,Forty foot high cube,SEA,DRY,,2
+Y,40HNOR,Forty foot high cube non-operating reefer,SEA,DRY,,2
+Y,40NOR,Forty foot non-operating reefer,SEA,DRY,,2
+Y,40OT,Forty foot open top,SEA,TOP,,2
+Y,40RF,Forty foot reefer,SEA,RFG,,2
+Y,40RQ,Forty foot high cube reefer,SEA,RFG,,2
+Y,45HC,Forty Five foot high cube,SEA,DRY,,2
+Y,XAWA,XAW 747,AIR,DRY,5,0
+Y,RQP,Thermal Certified Aircraft Container,AIR,TAC,7A,0
+Y,RQN,Thermal Certified Aircraft Container,AIR,TAC,6A,0
+Y,RQF,Thermal Certified Aircraft Container,AIR,TAC,6A,0
+Y,RPP,Thermal Certified Aircraft Container,AIR,TAC,8D,0
+Y,RPN,Thermal Certified Aircraft Container,AIR,TAC,8D,0
+Y,RPE,Thermal Certified Aircraft Container,AIR,TAC,8D,0
+Y,RMU,Thermal Certified Aircraft Container,AIR,TAC,2WA,0
+Y,RMP,Thermal Certified Aircraft Container,AIR,TAC,2BG,0
+Y,RMF,Thermal Certified Aircraft Container,AIR,TAC,2W,0
+Y,RMA,Thermal Certified Aircraft Container,AIR,TAC,2,0
+Y,RLU,Thermal Certified Aircraft Container,AIR,TAC,6,0
+Y,RLP,Thermal Certified Aircraft Container,AIR,TAC,6,0
+Y,RLN,Thermal Certified Aircraft Container,AIR,TAC,6,0
+Y,RLK,Thermal Certified Aircraft Container,AIR,TAC,6,0
+Y,RLF,Thermal Certified Aircraft Container,AIR,TAC,6W,0
+Y,RKP,Thermal Certified Aircraft Container,AIR,TAC,8C,0
+Y,RKN,Thermal Certified Aircraft Container,AIR,TAC,8C,0
+Y,RKH,Thermal Certified Aircraft Container,AIR,TAC,8A,0
+Y,RKG,Thermal Certified Aircraft Container,AIR,TAC,8G,0
+Y,RKE,Thermal Certified Aircraft Container,AIR,TAC,8,0
+Y,RKC,Thermal Certified Aircraft Container,AIR,TAC,8B,0
+Y,RGB,Thermal Certified Aircraft Container,AIR,TAC,1,0
+Y,RGA,Thermal Certified Aircraft Container,AIR,TAC,1,0
+Y,RAU,Thermal Certified Aircraft Container,AIR,TAC,5W,0
+Y,RAP,Thermal Certified Aircraft Container,AIR,TAC,5A,0
+Y,RAK,Thermal Certified Aircraft Container,AIR,TAC,5,0
+Y,RAJ,Thermal Certified Aircraft Container,AIR,TAC,2A,0
+Y,RAF,Thermal Certified Aircraft Container,AIR,TAC,5WA,0
+Y,RAD,Thermal Certified Aircraft Container,AIR,TAC,2C,0
+Y,RAA,Thermal Certified Aircraft Container,AIR,TAC,2A,0
+Y,QPP,Certified Fire Resistant Container,AIR,FRC,8D,0
+Y,QPN,Certified Fire Resistant Container,AIR,FRC,8D,0
+Y,QPE,Certified Fire Resistant Container,AIR,FRC,8D,0
+Y,QKP,Certified Fire Resistant Container,AIR,FRC,8C,0
+Y,QKN,Certified Fire Resistant Container,AIR,FRC,8,0
+Y,QKH,Certified Fire Resistant Container,AIR,FRC,8A,0
+Y,QKG,Certified Fire Resistant Container,AIR,FRC,8G,0
+Y,QKE,Certified Fire Resistant Container,AIR,FRC,8,0
+Y,QKC,Certified Fire Resistant Container,AIR,FRC,8B,0
+Y,PM-2WA,PM 2WA,AIR,DRY,2WA,0
+Y,PM-2Q,PM 2/2Q,AIR,DRY,2Q,0
+Y,PM-2H,PM 2H,AIR,DRY,2H,0
+Y,PL-6,PL 6,AIR,DRY,6,0
+Y,PG-1S,PG 1/1S,AIR,DRY,1S,0
+Y,PA-5,PA 5,AIR,DRY,5,0
+Y,P1P-PAP,P1P PAP PAG,AIR,DRY,5,0
+Y,MQP,Thermal Non-Certified Aircraft Container,AIR,TAC,7A,0
+Y,MQN,Thermal Non-Certified Aircraft Container,AIR,TAC,6A,0
+Y,MQF,Thermal Non-Certified Aircraft Container,AIR,TAC,6A,0
+Y,MPP,Thermal Non-Certified Aircraft Container,AIR,TAC,8D,0
+Y,MPN,Thermal Non-Certified Aircraft Container,AIR,TAC,8D,0
+Y,MPE,Thermal Non-Certified Aircraft Container,AIR,TAC,8D,0
+Y,MMU,Thermal Non-Certified Aircraft Container,AIR,TAC,2WA,0
+Y,MMP,Thermal Non-Certified Aircraft Container,AIR,TAC,2BG,0
+Y,MMF,Thermal Non-Certified Aircraft Container,AIR,TAC,2W,0
+Y,MLU,Thermal Non-Certified Aircraft Container,AIR,TAC,6,0
+Y,MLP,Thermal Non-Certified Aircraft Container,AIR,TAC,6,0
+Y,MLN,Thermal Non-Certified Aircraft Container,AIR,TAC,6,0
+Y,MLK,Thermal Non-Certified Aircraft Container,AIR,TAC,6,0
+Y,MLF,Thermal Non-Certified Aircraft Container,AIR,TAC,6W,0
+Y,MKP,Thermal Non-Certified Aircraft Container,AIR,TAC,8C,0
+Y,MKN,Thermal Non-Certified Aircraft Container,AIR,TAC,8,0
+Y,MKH,Thermal Non-Certified Aircraft Container,AIR,TAC,8A,0
+Y,MKG,Thermal Non-Certified Aircraft Container,AIR,TAC,8G,0
+Y,MKE,Thermal Non-Certified Aircraft Container,AIR,TAC,8,0
+Y,MKC,Thermal Non-Certified Aircraft Container,AIR,TAC,8B,0
+Y,MAU,Thermal Non-Certified Aircraft Container,AIR,TAC,5W,0
+Y,MAP,Thermal Non-Certified Aircraft Container,AIR,TAC,5A,0
+Y,MAK,Thermal Non-Certified Aircraft Container,AIR,TAC,5,0
+Y,MAF,Thermal Non-Certified Aircraft Container,AIR,TAC,5WA,0
+Y,LD-9,LD9 AAP ATA,AIR,DRY,5,0
+Y,LD-8,LD8 AQ ATA,AIR,DRY,6B,0
+Y,LD-7,LD7 AAK ATA,AIR,DRY,5,0
+Y,LD-6,LD6 ALF ATA,AIR,DRY,6,0
+Y,LD-3,LD3 PA,AIR,DRY,5,0
+Y,LD-29,LD29 AAU,AIR,DRY,5,0
+Y,LD-26,LD26 AAF,AIR,DRY,5,0
+Y,LD-2,LD2 APA APE,AIR,DRY,8D,0
+Y,LD-11-PLA,LD11 PLA,AIR,DRY,6,0
+Y,LD-11-ALP,LD11 ALP,AIR,DRY,6,0
+Y,LD-1,LD1 AKC AVE,AIR,DRY,5,0
+Y,LAZ,Certified Multi-Contour Aircraft Container,AIR,ACN,3,0
+Y,LAY,Certified Multi-Contour Aircraft Container,AIR,ACN,3,0
+Y,LAK,Certified Multi-Contour Aircraft Container,AIR,ACN,5,0
+Y,HMJ,Certified Horse Stall,AIR,HST,2Q,0
+Y,HMA,Certified Horse Stall,AIR,HST,2,0
+Y,DQP,Non-certified Aircraft Container,AIR,ACN,6A,0
+Y,DQN,Non-certified Aircraft Container,AIR,ACN,6A,0
+Y,DQF,Non-certified Aircraft Container,AIR,ACN,6A,0
+Y,DPP,Non-certified Aircraft Container,AIR,ACN,8D,0
+Y,DPN,Non-certified Aircraft Container,AIR,ACN,8D,0
+Y,DPE,Non-certified Aircraft Container,AIR,ACN,8D,0
+Y,DMU,Non-certified Aircraft Container,AIR,ACN,2WA,0
+Y,DMP,Non-certified Aircraft Container,AIR,ACN,2BG,0
+Y,DMF,Non-certified Aircraft Container,AIR,ACN,2W,0
+Y,DLU,Non-certified Aircraft Container,AIR,ACN,6,0
+Y,DLP,Non-certified Aircraft Container,AIR,ACN,6A,0
+Y,DLN,Non-certified Aircraft Container,AIR,ACN,6,0
+Y,DLF,Non-certified Aircraft Container,AIR,ACN,6W,0
+Y,DKP,Non-certified Aircraft Container,AIR,ACN,8C,0
+Y,DKN,Non-certified Aircraft Container,AIR,ACN,8,0
+Y,DKH,Non-certified Aircraft Container,AIR,ACN,8A,0
+Y,DKG,Non-certified Aircraft Container,AIR,ACN,8G,0
+Y,DKE,Non-certified Aircraft Container,AIR,ACN,8,0
+Y,DKC,Non-certified Aircraft Container,AIR,ACN,8B,0
+Y,DAU,Non-certified Aircraft Container,AIR,ACN,5W,0
+Y,DAP,Non-certified Aircraft Container,AIR,ACN,5A,0
+Y,DAK,Non-certified Aircraft Container,AIR,ACN,5,0
+Y,DAF,Non-certified Aircraft Container,AIR,ACN,5WA,0
+Y,BKH,Certified Aircraft Container,AIR,ACN,8A,0
+Y,ARA,Certified Aircraft Container,AIR,ACN,1P,0
+Y,AQP,Certified Aircraft Container,AIR,ACN,7A,0
+Y,AQN,Certified Aircraft Container,AIR,ACN,6A,0
+Y,AQF,Certified Aircraft Container,AIR,ACN,6A,0
+Y,APP,Certified Aircraft Container,AIR,ACN,8D,0
+Y,APN,Certified Aircraft Container,AIR,ACN,8D,0
+Y,APE,Certified Aircraft Container,AIR,ACN,8D,0
+Y,AMX,Certified Aircraft Container,AIR,ACN,2H,0
+Y,AMV,Certified Aircraft Container,AIR,ACN,2Q,0
+Y,AMU-2BG,AMU 2BG,AIR,DRY,2BG,0
+Y,AMU,Certified Aircraft Container,AIR,ACN,2WA,0
+Y,AMP,Certified Aircraft Container,AIR,ACN,2BG,0
+Y,AML,Certified Aircraft Container,AIR,ACN,2H,0
+Y,AMJ,Certified Aircraft Container,AIR,ACN,2Q,0
+Y,AMF,Certified Aircraft Container,AIR,ACN,2W,0
+Y,AMD,Certified Aircraft Container,AIR,ACN,2H,0
+Y,AMA-2Q,AMA 2Q,AIR,DRY,2Q,0
+Y,AMA,Certified Aircraft Container,AIR,ACN,2,0
+Y,ALU,Certified Aircraft Container,AIR,ACN,6W,0
+Y,ALP,Certified Aircraft Container,AIR,ACN,6,0
+Y,ALN,Certified Aircraft Container,AIR,ACN,6W,0
+Y,ALK,Certified Aircraft Container,AIR,ACN,6W,0
+Y,ALF,Certified Aircraft Container,AIR,ACN,6W,0
+Y,AKP,Certified Aircraft Container,AIR,ACN,8C,0
+Y,AKN,Certified Aircraft Container,AIR,ACN,8C,0
+Y,AKH,Certified Aircraft Container,AIR,ACN,8A,0
+Y,AKG,Certified Aircraft Container,AIR,ACN,8G,0
+Y,AKE,Certified Aircraft Container,AIR,ACN,8,0
+Y,AKC,Certified Aircraft Container,AIR,ACN,8B,0
+Y,AGB,Certified Aircraft Container,AIR,ACN,1,0
+Y,AGA,Certified Aircraft Container,AIR,ACN,1,0
+Y,AFP,Certified Aircraft Container,AIR,ACN,2R,0
+Y,ABB,Certified Aircraft Container,AIR,ACN,2B,0
+Y,AAZ,Certified Aircraft Container,AIR,ACN,3,0
+Y,AAY,Certified Aircraft Container,AIR,ACN,3,0
+Y,AAV,Certified Aircraft Container,AIR,ACN,2A,0
+Y,AAU,Certified Aircraft Container,AIR,ACN,5W,0
+Y,AAP,Certified Aircraft Container,AIR,ACN,5A,0
+Y,AAM,Certified Aircraft Container,AIR,ACN, 2A,0
+Y,AAK,Certified Aircraft Container,AIR,ACN,5,0
+Y,AAJ,Certified Aircraft Container,AIR,ACN,2,0
+Y,AAF,Certified Aircraft Container,AIR,ACN,5WA,0
+Y,AAD,Certified Aircraft Container,AIR,ACN,2C,0
+Y,AAA,Certified Aircraft Container,AIR,ACN,2A,0
+Y,WALK2,WALKING FLOOR TRAILER 42,ROA,,,0
+Y,WALK1,WALKING FLOOR TRAILER 45,ROA,,,0
+Y,WALK,WALKING FLOOR TRAILER 48,ROA,,,0
+Y,VANT,CLOSED VAN 53,ROA,,,0
+Y,VAN5,CLOSED VAN 28x102,ROA,,,0
+Y,VAN4,CLOSED VAN 28x96,ROA,,,0
+Y,VAN3,CLOSED VAN 45,ROA,,,0
+Y,VAN2,CLOSED VAN 48,ROA,,,0
+Y,VAN1,CLOSED VAN 48x102,ROA,,,0
+Y,STEP2,STEP DECK TRAILER 53X102,ROA,,,0
+Y,STEP1,STEP DECK TRAILER 46X102,ROA,,,0
+Y,STEP,STEP DECK TRAILER 48X102,ROA,,,0
+Y,STEEL1,STEEL DUMP TRAILER 40,ROA,,,0
+Y,STEEL,STEEL DUMP TRAILER 19,ROA,,,0
+Y,SIDE,SIDE DUMP TRAILER 36,ROA,,,0
+Y,RTRK,Truck,ROA,,,0
+Y,RTIP,Tipper,ROA,,,0
+Y,RTCV,45-foot Flat Top Convertible,ROA,,,0
+Y,RTAU,Tautliner,ROA,,,0
+Y,RSDL,Sideloader,ROA,,,0
+Y,RRTN,Road Train Trailer and Dog,ROA,,,0
+Y,RRPN,45-foot Pan Refrigerator,ROA,,,0
+Y,RPUP1,ROAD PUP 28X102,ROA,,,0
+Y,RPUP,Pup Trailer,ROA,,,0
+Y,RLMZ,45-foot Tautliner Mezzanine Floor,ROA,,,0
+Y,RLJM,45-foot Tautliner Jumbo,ROA,,,0
+Y,RLDD,45-foot Tautliner Drop Deck,ROA,,,0
+Y,RFPN,45-foot Pan Freezer,ROA,,,0
+Y,REFR1,REFRIGERATED VAN 53X102,ROA,,,0
+Y,REFR,REFRIGERATED VAN 48X102,ROA,,,0
+Y,RDPN,45-foot Pan Dry,ROA,,,0
+Y,RBDT,B-Double Tautliner,ROA,,,0
+Y,RBDF,B-Double Flat Top,ROA,,,0
+Y,RATR,A Trailer,ROA,,,0
+Y,R8TL,48-foot Tautliner,ROA,,,0
+Y,R8FT,48-foot Flat Top,ROA,,,0
+Y,R5TL,45-foot Tautliner,ROA,,,0
+Y,R5FT,45-foot Flat Top,ROA,,,0
+Y,R1TL,41-foot Tautliner,ROA,,,0
+Y,R1FT,41-foot Flat Top,ROA,,,0
+Y,OPEN2,OPEN TOP 48,ROA,,,0
+Y,OPEN1,OPEN TOP 46,ROA,,,0
+Y,OPEN,OPEN TOP 28,ROA,,,0
+Y,LOWB1,LOWBOY48X102,ROA,,,0
+Y,LOWB,LOWBOY 50X102,ROA,,,0
+Y,LOGG,LOGGING TRAILER,ROA,,,0
+Y,LOG3,LOGGING 28,ROA,,,0
+Y,LOG2,LOGGING 48,ROA,,,0
+Y,LOG1,LOGGING 40,ROA,,,0
+Y,LIVE3,LIVESTOCK TRAILER,ROA,,,0
+Y,LIVE2,LIVESTOCK TRAILER 53X102,ROA,,,0
+Y,LIVE1,LIVESTOCK TRAILER 48X102,ROA,,,0
+Y,LIVE,LIVESTOCK TRAILER 48X96,ROA,,,0
+Y,KNUC,KNUCKLEBOOM LOADER,ROA,,,0
+Y,GRAI7,GRAIN HAULER 40,ROA,,,0
+Y,GRAI6,GRAIN HAULER 38,ROA,,,0
+Y,GRAI5,GRAIN HAULER 36,ROA,,,0
+Y,GRAI4,GRAIN HAULER 34,ROA,,,0
+Y,GRAI3,GRAIN HAULER 30,ROA,,,0
+Y,GRAI2,GRAIN HAULER 26,ROA,,,0
+Y,GRAI,GRAIN HAULER 42,ROA,,,0
+Y,GRA1,GRAIN HAULER 22,ROA,,,0
+Y,FLAT6,FLATBED 53,ROA,,,0
+Y,FLAT5,FLATBED 48x102,ROA,,,0
+Y,FLAT4,FLATBED 48x96,ROA,,,0
+Y,FLAT3,FLATBED 45x96,ROA,,,0
+Y,FLAT1,FLATBED 42x102,ROA,,,0
+Y,FLAT,FLATBED 42x96,ROA,,,0
+Y,DUMP3,DUMP TRAILER 42,ROA,,,0
+Y,DUMP2,DUMP TRAILER 42x96,ROA,,,0
+Y,DUMP1,DUMP TRAILER,ROA,,,0
+Y,DUMP,DUMP TRAILER,ROA,,,0
+Y,DROP3,DROPDECK OR ROLLOFF 53x102,ROA,,,0
+Y,DROP2,DROPDECK OR ROLLOFF 45x102,ROA,,,0
+Y,DROP1,DROP DECK OR ROLLOFF 42x102,ROA,,,0
+Y,DROP,DROP DECK OR ROLLOFF 48X102,ROA,,,0
+Y,CURT,CURTAIN SIDER,ROA,,,0
+Y,CHIP,CHIP TRAILER,ROA,,,0
+Y,CARH4,CAR HAULER 20,ROA,,,0
+Y,CARH3,CAR HAULER 24,ROA,,,0
+Y,CARH2,CAR HAULER 48,ROA,,,0
+Y,CARH1,CAR HAULER 48,ROA,,,0
+Y,CARH,CAR HAULER 53,ROA,,,0
+Y,CABL,CABLE SCRAPPER TRAILER,ROA,,,0
+Y,BELLY,BELLY DUMP TRAILER 40,ROA,,,0
+Y,8TON,Truck for 8 Ton,ROA,,,0
+Y,5TON,Truck for 5 Ton,ROA,,,0
+Y,3TON,Truck for 3 Ton,ROA,,,0
+Y,12TON,Truck for 12 Ton,ROA,,,0
+Y,10TON,Truck for 10 Ton,ROA,,,0
+Y,45HW,45 Feet High Cube Palletwide Containers,SEA,DRY,,2
+Y,40PL,Forty foot platform,SEA,DRY,,2
+Y,40HW,40 Feet High Cube Palletwide Containers,SEA,DRY,,2
+Y,40HCOT,Forty foot high cube open top,SEA,TOP,,2
+Y,40FR,Forty foot flatrack,SEA,FLT,,2
+Y,20TK,20 Feet Tank Container,SEA,DRY,,1
+Y,20RF,Twenty foot reefer,SEA,RFG,,1
+Y,20PL,Twenty foot platform,SEA,DRY,,1
+Y,20NOR,Twenty foot non-operating reefer,SEA,DRY,,1
+Y,20HC,Twenty foot high cube,SEA,DRY,,1
+Y,20FR,Twenty foot flatrack,SEA,FLT,,1

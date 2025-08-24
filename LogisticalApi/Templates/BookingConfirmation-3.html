@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{TRANSPORT_MODE_NAME}} {{CONTAINER_MODE_CODE}} Departure Booking Confirmation</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Roboto", sans-serif;
+            font-size: 12px;
+            line-height: 1.4;
+            color: #000;
+            background: #fff;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            page-break-inside: auto;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 6px 8px;
+            text-align: left;
+            font-size: 11px;
+        }
+        th {
+            font-weight: bold;
+            background: #f0f0f0;
+        }
+        .no-border {
+            border: none !important;
+        }
+        .section-title {
+            font-size: 16px;
+            font-weight: bold;
+            padding: 10px 0 5px 0;
+        }
+        .document-title {
+            font-size: 18px;
+            font-weight: bold;
+            text-align: start;
+            margin: 15px 0;
+        }
+        .goods-description {
+            border: 1px solid #ccc;
+            min-height: 100px;
+            padding: 10px;
+            margin-top: 10px;
+            font-size: 11px;
+        }
+        .footer-table td {
+            font-size: 11px;
+            padding-top: 30px;
+        }
+        .header {
+            padding: 10px 0;
+            margin-bottom: 50px;
+            
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 80px;
+            max-height: 120px;
+        }
+        .header-image {
+            max-width: 100%;       
+            /* max-height: px;       */
+            height: auto;          
+            width: auto;           
+            object-fit: contain;   
+            object-position: center;
+        }
+        .img-logo {
+            width: 100px;
+            height: auto;
+        }
+        .company-info {
+            flex: 1;
+        }
+        .website {
+            color: #063277;
+            text-align: right;
+            font-size: 11px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Figma Paper Size: Width 1,397px, Height 1,977px -->
+    <!-- Header Section -->
+    <div class="header">
+            <img class="header-image" src="{{HEADER_IMAGE_BASE64}}" alt="Company Header" />
+    </div>
+
+    <div class="document-title">{{TRANSPORT_MODE_NAME}} {{CONTAINER_MODE_CODE}} Departure Booking Confirmation</div>
+
+    <!-- Info Grid Section -->
+    <table style="background-color: #F3F8FF; margin-bottom: 20px; border:none; width:100%;">
+        <tr>
+            <td style="width:50%; vertical-align:top; border:none; padding:16px 12px 24px 16px;">
+                <div style="font-weight: bold; font-size: 14px; margin-bottom: 6px;">CONSIGNOR</div>
+                <div style="font-size: 10px;">
+                    <div>{{CONSIGNOR_COMPANY}}</div>
+                    <div>{{CONSIGNOR_ADDRESS}}</div>
+                    <div>{{CONSIGNOR_CITY}}</div>
+                </div>
+            </td>
+            <td style="width:20%; vertical-align:top; border:none; padding:16px 16px 8px 12px;">
+                <table class="no-border" style="width:100%; border:none;">
+                    <tr class="no-border">
+                        <td class="no-border"
+                            style="font-size:10px; text-align:left; padding-bottom:2px; color: #0C223D;">
+                            <strong style="width: 80px; display:inline-block;">BOOKING NO</strong>: {{BOOKING_NO}}
+                        </td>
+                    </tr>
+                    <tr class="no-border">
+                        <td class="no-border"
+                            style="font-size:10px; text-align:left; padding-bottom:2px; color: #0C223D;">
+                            <strong style="width: 80px; display:inline-block;">DATE</strong>: {{DATE}}
+                        </td>
+                    </tr>
+                    <tr class="no-border">
+                        <td class="no-border" style="font-size:10px; text-align:left;">
+                            <strong style="width: 80px; display:inline-block; color: #0C223D;">Shipper Ref</strong>:
+                            {{SHIPPER_REF}}
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Shipment Details Section -->
+    <div class="section-title">SHIPMENT DETAILS</div>
+    <div style="border: 1px solid #ccc; margin-bottom: 10px;">
+        <table style="margin-bottom: 20px; border:none; table-layout:fixed; width:100%;">
+            <tr>
+                <td style="width:33.3333%; vertical-align:top; border:none; padding:0 6px 0 0;">
+                    <div style="background:#fff; padding:10px 10px 16px 10px; min-height:110px;">
+                        <div style="font-weight:bold; text-align:left; padding:6px 8px; margin:-10px -10px 8px -10px;">
+                            SHIPPER</div>
+                        <div style="font-size:10px;">{{SHIPPER_ADDRESS}}</div>
+                    </div>
+                </td>
+                <td style="width:33.3333%; vertical-align:top; border:none; padding:0 6px 0 0;">
+                    <div style="background:#fff; padding:10px 10px 16px 10px; min-height:110px;">
+                        <div style="font-weight:bold; text-align:left; padding:6px 8px; margin:-10px -10px 8px -10px;">
+                            CONSIGNEE</div>
+                        <div style="font-size:10px;">{{CONSIGNEE_ADDRESS}}</div>
+                    </div>
+                </td>
+                <td style="width:33.3333%; vertical-align:top; border:none; padding:0 0 0 6px;">
+                    <div style="background:#fff; padding:10px 10px 16px 10px; min-height:110px;">
+                        <div style="font-weight:bold; text-align:left; padding:6px 8px; margin:-10px -10px 8px -10px;">
+                            NOTIFY PARTY</div>
+                        <div style="font-size:10px;">{{NOTIFY_PARTY_ADDRESS}}</div>
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Charges Section -->
+    <div style="background-color: #0C223D; color: white; font-weight: bold; padding: 5px 3px;">
+        CHARGES
+    </div>
+    <table
+        style="border-radius: 3px; margin-bottom: 20px; table-layout:fixed; width:100%; border-collapse:collapse; border: 1px solid #ccc;">
+        <tr>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                Payment Term</th>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                Additional Term</th>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                Goods Currency</th>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                Goods Value</th>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                Insurance Currency</th>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                Insurance Value</th>
+        </tr>
+        <tr>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{PAYMENT_TERM}}</td>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{ADDITIONAL_TERM}}
+            </td>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{GOODS_CURRENCY}}</td>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{GOODS_VALUE}}</td>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{INSURANCE_CURRENCY}}
+            </td>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{INSURANCE_VALUE}}
+            </td>
+        </tr>
+    </table>
+
+    <!-- Container Section -->
+    <div style="background-color: #0C223D; color: white; font-weight: bold; padding: 5px 3px;">
+        CONTAINER SUMMARY: {{CONTAINER_SUMMARY}}
+    </div>
+    <table style="border-radius: 3px; margin-bottom: 20px; table-layout:fixed; width:100%; border-collapse:collapse; border: 1px solid #ccc;">
+    <tr>
+        <th style="width:25%; border:none; padding:6px 8px; text-align:left; background-color: white;">Container No</th>
+        <th style="width:25%; border:none; padding:6px 8px; text-align:left; background-color: white;">Type</th>
+        <th style="width:25%; border:none; padding:6px 8px; text-align:left; background-color: white;">Count</th>
+        <th style="width:25%; border:none; padding:6px 8px; text-align:left; background-color: white;">Seal No</th>
+    </tr>
+    {{CONTAINER_ROWS}}
+</table>
+
+    <!-- Pack List Section -->
+    <div style="background-color: #0C223D; color: white; font-weight: bold; padding: 5px 3px;">
+    PACKING DETAILS
+</div>
+<table style="border-radius: 3px; margin-bottom: 20px; table-layout:fixed; width:100%; border-collapse:collapse; border: 1px solid #ccc;">
+    <tr>
+        <th style="width:11.11%; border:none; padding:6px 8px; text-align:left; background-color: white;">Packages</th>
+        <th style="width:11.11%; border:none; padding:6px 8px; text-align:left; background-color: white;">Type</th>
+        <th style="width:11.11%; border:none; padding:6px 8px; text-align:left; background-color: white;">Weight</th>
+        <th style="width:11.11%; border:none; padding:6px 8px; text-align:left; background-color: white;">Chargeable</th>
+        <th style="width:11.11%; border:none; padding:6px 8px; text-align:left; background-color: white;">Volume</th>
+        <th style="width:11.11%; border:none; padding:6px 8px; text-align:left; background-color: white;">Length</th>
+        <th style="width:11.11%; border:none; padding:6px 8px; text-align:left; background-color: white;">Width</th>
+        <th style="width:11.11%; border:none; padding:6px 8px; text-align:left; background-color: white;">Height</th>
+        <th style="width:11.11%; border:none; padding:6px 8px; text-align:left; background-color: white;">Commodity</th>
+    </tr>
+    {{PACKING_ROWS}}
+</table>
+
+    <!-- DANGEROUS GOODS Section -->
+    <!-- <div style="background-color: #0C223D; color: white; font-weight: bold; padding: 5px 3px;">
+        DANGEROUS GOODS
+    </div>
+    <table
+        style="border-radius: 3px; margin-bottom: 20px; table-layout:fixed; width:100%; border-collapse:collapse; border: 1px solid #ccc;">
+        <tr>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                DG Substance</th>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                DG Name</th>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                Class</th>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                Goods Descritpion</th>
+        </tr>
+        <tr>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{DG_SUBTANCE}}</td>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{DG_NAME}}</td>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{CLASS}}</td>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{GOOD_DESCRIPTION}}</td>
+        </tr>
+    </table> -->
+
+    <!-- Routing Information Section -->
+    <div style="font-weight: bold; padding: 5px 3px;">
+        ROUTING INFORMATION
+    </div>
+    <table
+        style="border-radius: 3px; margin-bottom: 20px; table-layout:fixed; width:100%; border-collapse:collapse; border: 1px solid #ccc;">
+        <tr>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                MODE</th>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                ORIGIN</th>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                DESTINATION</th>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                LOAD</th>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                DISCH.</th>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                ETA</th>
+            <th style="width:16.6666%; border:none; padding:6px 8px; text-align:left; background-color: white;">
+                ETD</th>
+        </tr>
+        <tr>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{MODE}}</td>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{ORIGIN}}</td>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{DESTINATION}}</td>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{LOAD}}</td>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{DISCH}}</td>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{ETA}}</td>
+            <td style="width:16.6666%; border:none; padding:6px 8px; text-align:left;">{{ETD}}</td>
+
+        </tr>
+    </table>
+
+    <!-- Footer Section -->
+    <!--<table class="footer-table" style="width:100%; margin-top:30px; border:none;">
+        <tr>
+            <td style="border:none; text-align:left;">
+                <strong>PRINTED BY</strong><br>{{PRINTED_BY}}
+            </td>
+            <td style="border:none; text-align:right;">
+                <strong>Page {{page}} of {{toPage}}</strong>
+            </td>
+        </tr>
+    </table>-->
+</body>
+</html>

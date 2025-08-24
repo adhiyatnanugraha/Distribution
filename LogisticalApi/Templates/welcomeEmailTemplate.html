@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome [User] to IFB Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Roboto', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f6f7;
+        }
+
+        .container {
+            max-width: 644px;
+            margin: 0 auto;
+            background-color: #f3f8ff;
+        }
+
+        .header {
+            background-image: url('https://ifb-prod.s3.eu-central-1.amazonaws.com/uploads/images/Email+Template+Header.png');
+            background-size: cover;
+            background-position: left;
+            background-repeat: no-repeat;
+            background-color: #063277 !important;
+            height: 100px;
+            padding: 20px;
+        }
+
+        .content {
+            padding: 30px;
+            color: #465a6c;
+            font-weight: 300;
+            font-size: 16px;
+        }
+
+        .content p {
+            margin-top: 0;
+        }
+
+        .content p.title {
+            color: #05285f;
+            font-weight: 400;
+        }
+
+        .content .list-items {
+            padding-left: 0;
+            list-style-type: none;
+            color: #05285f;
+            font-weight: 400;
+            margin-top: 0;
+        }
+
+        .action-list {
+            margin-top: 0;
+        }
+
+        .btn {
+            display: inline-block;
+            width: 200px;
+            text-decoration: none;
+            padding: 12px 0;
+            font-weight: bold;
+            border-radius: 4px;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            transition: background-color 0.3s ease, color 0.3s ease, border 0.3s ease;
+        }
+
+        .btn-primary {
+            background-color: #063277 !important;
+            color: #ffffff !important;
+            border: 1px solid #063277 !important;
+        }
+
+            .btn-primary:hover {
+                background-color: #05285f !important;
+                color: #ffffff !important;
+            }
+
+        .footer {
+            background-color: #D8E7FF;
+            padding: 20px 30px;
+            font-size: 14px;
+            color: #06317784;
+        }
+
+        .items-center {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header"></div>
+        <div class="content">
+            <p>Dear [User],</p>
+            <p>
+                We’re pleased to inform you that your user account has been successfully created in the IFB [Role]
+                Portal.
+            </p>
+            <p>
+                To get started, please click the button below to <span style="color: #05285f; font-weight: 400;">update
+                    your password.</span>
+                If you have any issues accessing the portal or resetting your password, feel free to contact our support
+                team at <span style="color: #05285f; font-weight: 300;">[Support Email or Contact Info].</span>
+            </p>
+            <p>Welcome aboard!</p>
+            <p style="margin-top: 50px;">
+                Best regards,<br />
+                IFB Support Team</p>
+            <div class="items-center" style="margin-top: 40px; margin-bottom: 20px;">
+                <a href="https://google.com" target="_blank" class="btn btn-primary">
+                    Update your password
+                </a>
+            </div>
+        </div>
+        <div class="footer">
+            © OneByOne Pty Ltd 2025. <br />
+            Connect and control with digital precision™
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,222 @@
+﻿namespace LogisticalApi.Helpers
+{
+    public class DocumentCodeLookup
+    {
+        /// <summary>
+        /// Retrieves the document description associated with the given code.
+        /// </summary>
+        /// <param name="code">The document code to look up.</param>
+        /// <returns>The corresponding document description if found; otherwise, an empty string.</returns>
+        public static string GetDocumentDescription(string code)
+        {
+            return DocumentPairs.TryGetValue(code, out var description) ? description : string.Empty;
+        }
+
+        /// <summary>
+        /// Searches the dictionary for entries where the code or description contains the given keyword (case-insensitive).
+        /// </summary>
+        /// <param name="keyword">The keyword to search for.</param>
+        /// <returns>A list of matching code-description pairs.</returns>
+        public static List<KeyValuePair<string, string>> Search(string? keyword)
+        {
+            if (string.IsNullOrWhiteSpace(keyword))
+                return DocumentPairs.ToList();
+
+            keyword = keyword.Trim();
+            return DocumentPairs
+                .Where(kvp =>
+                    kvp.Key.Contains(keyword, StringComparison.OrdinalIgnoreCase) ||
+                    kvp.Value.Contains(keyword, StringComparison.OrdinalIgnoreCase))
+                .ToList();
+        }
+
+        /// <summary>
+        /// All document codes and descriptions registered under IFB.
+        /// Exported on 19-May-2025
+        /// </summary>
+        private static readonly Dictionary<string, string> DocumentPairs = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        {
+            ["ACV"] = "Account Voucher",
+            ["AGI"] = "Agents Invoice",
+            ["AIN"] = "Agents Instruction",
+            ["ARC"] = "Arrival Notice and Charge Sheet",
+            ["ARE"] = "Authorisation Release",
+            ["ARN"] = "Arrival Notice",
+            ["ATD"] = "Authority to Deal",
+            ["BCA"] = "Booking Cartage Advice",
+            ["BCT"] = "Beneficiary Certificate",
+            ["BDR"] = "Bank Draft",
+            ["BKC"] = "Booking Confirmation",
+            ["BKG"] = "Booking Request",
+            ["BKS"] = "Bank Slip",
+            ["BOA"] = "BOM Assemble Instruction",
+            ["BOD"] = "BOM Disassemble Instruction",
+            ["BOE"] = "Bill Of Entry",
+            ["CAD"] = "Cartage Advice",
+            ["CAR"] = "Cartage Advice With Receipt",
+            ["CAT"] = "Catalogue",
+            ["CAU"] = "Customs Authority",
+            ["CBK"] = "Carrier Booking Confirmation",
+            ["CDR"] = "Container Detention Reminder",
+            ["CER"] = "Customs Error",
+            ["CHG"] = "Charge Sheet",
+            ["CIV"] = "Commercial Invoice",
+            ["CLI"] = "Container List",
+            ["CLR"] = "Clearance",
+            ["CLS"] = "Container Liability Statement",
+            ["CNE"] = "Consignee Doumentation",
+            ["CNR"] = "Consignor Documentation",
+            ["COA"] = "Consolidation Advice",
+            ["COO"] = "Certificate of Origin",
+            ["COR"] = "Certificate of Receipt",
+            ["COT"] = "Cotton Certificate",
+            ["CSD"] = "Consignment Security Declaration",
+            ["CSS"] = "Container Summary Sheet",
+            ["CST"] = "Customs Status Advice",
+            ["CTK"] = "Haulier Insurance",
+            ["CTR"] = "Container Release",
+            ["CUP"] = "Customs Preliminary",
+            ["CUS"] = "Customs Certificate",
+            ["DAL"] = "Delay Alert",
+            ["DAN"] = "Documents Available Notice",
+            ["DBL"] = "Draft Bill of Lading",
+            ["DCF"] = "Documentary Collection Form",
+            ["DEC"] = "Declaration of Compliance",
+            ["DGF"] = "Dangerous Goods Form",
+            ["DIS"] = "Disbursement Note",
+            ["DLB"] = "Delivery Labels",
+            ["DNO"] = "Departure Notice",
+            ["DOO"] = "Document of Origin",
+            ["DOR"] = "Delivery Order",
+            ["DRC"] = "Dock Receipt",
+            ["EAD"] = "Export Accompanying Document",
+            ["ECA"] = "Export Cartage Advice",
+            ["ECD"] = "Exchange Control Declaration",
+            ["ECM"] = "Export Coload Master Manifest",
+            ["ECR"] = "Export Cartage Advice with Receipt",
+            ["EFT"] = "EFT Request",
+            ["EMN"] = "eManifest (CN)",
+            ["EPR"] = "Entry Print/ Customs Declaration Documents",
+            ["ERA"] = "Export Receival Advice",
+            ["EXA"] = "Export Authority",
+            ["EXD"] = "Exporter Documents",
+            ["FCR"] = "Forwarders Cargo Receipt",
+            ["FDC"] = "Food Control Certificate",
+            ["FUM"] = "Fumigation Certificate",
+            ["FWI"] = "Forwarding Instruction",
+            ["GTP"] = "Gate Pass",
+            ["HAR"] = "HVLV Archived Data",
+            ["HBL"] = "House Waybill/Bill of Lading",
+            ["HBT"] = "House Bill of lading TLX",
+            ["HCC"] = "Health Clearance Certificate",
+            ["HXD"] = "He Xiao Dan",
+            ["ICA"] = "Import Cartage Advice",
+            ["ICM"] = "Import Coload Master Manifest",
+            ["ICR"] = "Import Cartage Advice with Receipt",
+            ["ICT"] = "Import Certificate",
+            ["IDC"] = "Identification Check",
+            ["IEP"] = "Import/Export Permit",
+            ["ILR"] = "Invoice Lines Report",
+            ["INS"] = "Insurance Certificate",
+            ["INV"] = "Invoice",
+            ["IRT"] = "Interim Receipt",
+            ["LBL"] = "Label",
+            ["LCO"] = "Landed Costing",
+            ["LDL"] = "Load List",
+            ["LET"] = "Letter",
+            ["LI2"] = "Haulier Licence / Additional / Domestic",
+            ["LIC"] = "Haulier License",
+            ["LID"] = "Letter of Indemnity",
+            ["MAD"] = "Miscellaneous Shipping Manager Document",
+            ["MAN"] = "Manifest",
+            ["MBL"] = "Airway Bill/Ocean Bill of Lading",
+            ["MCD"] = "Miscellaneous Customs Document",
+            ["MCF"] = "Miscellaneous CFS Document",
+            ["MDC"] = "Manufacturer's Declaration",
+            ["MFD"] = "Miscellaneous Freight Document",
+            ["MOD"] = "Miscellaneous Order Management Document",
+            ["MSC"] = "Miscellaneous Document",
+            ["MSD"] = "Miscellaneous Sales Manager Document",
+            ["MSH"] = "Master House",
+            ["MUL"] = "Multiple Copies",
+            ["MVC"] = "Motor Vehicle Certificate",
+            ["NAF"] = "NAFTA Certificate",
+            ["NOT"] = "Shipment Notes",
+            ["OBL"] = "Original Bill Of Lading",
+            ["OFF"] = "Offer",
+            ["OUT"] = "Outturn Report",
+            ["PAL"] = "Pre Alert",
+            ["PER"] = "Permit",
+            ["PKD"] = "Packing Declaration",
+            ["PKL"] = "Packing List",
+            ["PMP"] = "Package Manifest by Package",
+            ["PMR"] = "Package Manifest by Product",
+            ["POA"] = "Power of Attorney",
+            ["POC"] = "Power of Attorney Customs",
+            ["POD"] = "Proof Of Delivery",
+            ["POF"] = "Power of Attorney Forwarding",
+            ["PPL"] = "Packing Package Label",
+            ["PRS"] = "Profit Share Calculation Worksheet",
+            ["PSB"] = "Scan Packing Barcodes",
+            ["QPK"] = "Quarantine Packing Declaration",
+            ["QPP"] = "Quarantine Print Preview",
+            ["QRA"] = "Quarantine Application/Coversheet",
+            ["QRC"] = "Quarantine Certificate",
+            ["QRP"] = "Quarantine Remote Print",
+            ["REG"] = "Registration Document",
+            ["REQ"] = "Request Document",
+            ["RQS"] = "Request for Service",
+            ["RRA"] = "Release/Removal Authority",
+            ["SAD"] = "Shipping Advice",
+            ["SAN"] = "Sanitary Certificate",
+            ["SCAA"] = "Competent Authority Approval",
+            ["SCCD"] = "Customs Clearance Documents",
+            ["SCLN"] = "Classification Notes",
+            ["SCR"] = "Security Screening Receipt",
+            ["SCTK"] = "Cargo Tracking Note",
+            ["SDN"] = "Shippers Departure Notice",
+            ["SEHB"] = "Electronic House Bill",
+            ["SHI"] = "Shipping Instruction",
+            ["SHO"] = "Shipping Order",
+            ["SIMD"] = "Image - Damage",
+            ["SIMG"] = "Image",
+            ["SLI"] = "Shippers Letter of Instruction",
+            ["SPOP"] = "Proof of Pickup",
+            ["SREP"] = "Scheduled Report",
+            ["STCI"] = "Enquiry",
+            ["STDC"] = "Transit Declaration of Commitment",
+            ["SWB"] = "Sea Waybill",
+            ["T2F"] = "T2LF Document",
+            ["TAD"] = "Transit Accompanying Document",
+            ["TDM"] = "Trademark",
+            ["TRM"] = "Telex Released MBL",
+            ["TSC"] = "Time Slot Confirmation",
+            ["TSR"] = "Time Slot Request",
+            ["VAT"] = "VAT Registration Document",
+            ["VET"] = "Veterinary Certificate",
+            ["VGM"] = "Verified Gross Container Weight",
+            ["WAC"] = "Warehouse Adjustment Confirmation",
+            ["WBL"] = "Warehouse Bill of Lading",
+            ["WCA"] = "Warehouse Cartage Advice",
+            ["WDL"] = "Warehouse Delivery Labels",
+            ["WIC"] = "Warehouse Inwards Confirmation",
+            ["WID"] = "Warehouse Invoice Detail",
+            ["WIN"] = "Warehouse Periodic Invoice",
+            ["WMR"] = "Weight/Measurement Report",
+            ["WNP"] = "Warehouse Non Picked Items",
+            ["WPA"] = "Warehouse Packing Slip",
+            ["WPB"] = "Warehouse Package Labels Basic",
+            ["WPL"] = "Warehouse Package Labels",
+            ["WPO"] = "Warehouse Pick Order Summary",
+            ["WPS"] = "Warehouse Picking Slip",
+            ["WPU"] = "Warehouse Putaway Sheet",
+            ["WSH"] = "Worksheet",
+            ["WSI"] = "Warehouse Pick Shortfall Items",
+            ["WSS"] = "Warehouse Stocktake Sheet",
+            ["WSV"] = "Warehouse Stocktake Variance",
+            ["WTR"] = "Warehouse Transfer Confirmation",
+            ["WWO"] = "Warehouse Work Order"
+        };
+    }
+
+}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Vendor Booking Notification</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Roboto', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f6f7;
+        }
+
+        .container {
+            max-width: 644px;
+            margin: 0 auto;
+            background-color: #f3f8ff;
+        }
+
+        .header {
+            background-image: url('https://ifb-prod.s3.eu-central-1.amazonaws.com/uploads/images/Email+Template+Header.png');
+            background-size: cover;
+            background-position: left;
+            background-repeat: no-repeat;
+            background-color: #063277 !important;
+            height: 100px;
+            padding: 20px;
+        }
+
+        .content {
+            padding: 30px;
+            color: #465a6c;
+            font-weight: 300;
+            font-size: 16px;
+        }
+
+        .content p {
+            margin-top: 0;
+        }
+
+        .content p.title {
+            color: #05285f;
+            font-weight: 400;
+        }
+
+        .content .list-items {
+            color: #05285f;
+            font-weight: 400;
+            margin-top: 0;
+        }
+
+        .action-list {
+            margin-top: 0;
+        }
+
+        .btn {
+            display: inline-block;
+            width: 200px;
+            text-decoration: none !important;
+            padding: 12px 0;
+            font-weight: bold;
+            border-radius: 4px;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            transition: background-color 0.3s ease, color 0.3s ease, border 0.3s ease;
+        }
+
+        .btn-inverse {
+            border: 1px solid #063277 !important;
+            color: #063277 !important;
+            background-color: transparent;
+        }
+
+        .btn-inverse:hover {
+            background-color: #063277 !important;
+            color: #ffffff;
+        }
+
+        .btn-primary {
+            background-color: #063277 !important;
+            color: #ffffff;
+            border: 1px solid #063277 !important;
+        }
+
+        .btn-primary:hover {
+            background-color: #05285f !important;
+            color: #ffffff !important;
+        }
+
+        .items-center {
+           text-align: center;
+        }
+
+        .footer {
+            background-color: #D8E7FF !important;
+            padding: 20px 30px;
+            font-size: 14px;
+            color: #06317784;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header"></div>
+        <div class="content">
+            <p>Dear IFB Operation Team,</p>
+            <p>
+                The vendor has submitted the following Shipping Instructions. Please carefully review the information in
+                the updated Shipping Instructions Summary attached in PDF format, before confirming.
+            </p>
+            <p style="margin-bottom: 0px">
+                Shipping Instruction Details:
+            </p>
+            <ul class="list-items">
+                <li> SI Reference: [Insert SI Ref] </li>
+                <li>Consignee: [CONSIGNEE]</li>
+                <li>Consignor: [CONSIGNOR]</li>
+                <li>Notify Party: [NOTIFY PARTY]</li>
+                <li>Origin: [ORIGIN_PORT]</li>
+                <li>Destination: [DESTINATION_PORT]</li>
+                <li>ETD: [ETD]</li>
+                <li>Container Information: [CONTAINER]</li>
+            </ul>
+            <p style="margin-top: 40px;">
+                Kindly review the attached document and click the <strong style="color: #05285f;">ACKNOWLEDGE</strong> button below to proceed to the next step in the process.
+            </p>
+            <p style="margin-top: 40px;">
+                Thank you for your attention.
+            </p>
+            <div class="items-center" style="margin-top: 40px; margin-bottom: 20px;">
+                <a href="[CONFIRM_TOKEN_URL]" target="_blank" class="btn btn-primary">
+                    ACKNOWLEDGE
+                </a>
+            </div>
+        </div>
+        <div class="footer">
+            © OneByOne Pty Ltd 2025. <br />
+            Connect and control with digital precision™
+        </div>
+    </div>
+</body>
+
+</html>

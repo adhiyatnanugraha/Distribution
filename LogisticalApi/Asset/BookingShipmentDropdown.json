@@ -1,0 +1,1481 @@
+{
+    "PickupEquipmentNeeded": [
+        {
+            "item": "PSL",
+            "value": "Premise Supplies Lift",
+            "modes": [ "LSE", "LCL", "AIR", "ROAD", "COU" ]
+        },
+        {
+            "item": "HSL",
+            "value": "Haulier Supplies Lift",
+            "modes": [ "LSE", "LCL", "AIR", "ROAD", "COU" ]
+        },
+        {
+            "item": "HUL",
+            "value": "Hand Unload/Load by Premise",
+            "modes": [ "LSE", "LCL", "AIR", "ROAD", "COU" ]
+        },
+        {
+            "item": "HWL",
+            "value": "Hand Unload/Load by Haulier",
+            "modes": [ "LSE", "LCL", "AIR", "ROAD", "COU" ]
+        },
+        {
+            "item": "ANY",
+            "value": "Any",
+            "modes": [ "LSE", "FCL", "LCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU" ]
+        },
+        {
+            "item": "ASK",
+            "value": "Ask Client",
+            "modes": [ "LSE", "FCL", "AIR", "SEA", "ROAD", "RAIL", "COU" ]
+        },
+        {
+            "item": "WUP",
+            "value": "Wait for Pack/Unpack",
+            "modes": [ "FCL", "FTL", "SEA", "RAIL" ]
+        },
+        {
+            "item": "SDL",
+            "value": "Drop Container with Sideloader",
+            "modes": [ "FCL", "FTL", "SEA", "RAIL" ]
+        },
+        {
+            "item": "TRL",
+            "value": "Drop Trailer",
+            "modes": [ "FCL", "FTL", "SEA", "RAIL" ]
+        },
+        {
+            "item": "LOF",
+            "value": "Drop Container - Premise Supplies Lift",
+            "modes": [ "FCL", "FTL", "SEA", "RAIL" ]
+        }
+    ],
+    "DeliveryEquipmentNeeded": [
+        {
+            "item": "PSL",
+            "value": "Premise Supplies Lift",
+            "modes": [ "LSE", "LCL", "AIR", "ROAD", "COU" ]
+        },
+        {
+            "item": "HSL",
+            "value": "Haulier Supplies Lift",
+            "modes": [ "LSE", "LCL", "AIR", "ROAD", "COU" ]
+        },
+        {
+            "item": "HUL",
+            "value": "Hand Unload/Load by Premise",
+            "modes": [ "LSE", "LCL", "AIR", "ROAD", "COU" ]
+        },
+        {
+            "item": "HWL",
+            "value": "Hand Unload/Load by Haulier",
+            "modes": [ "LSE", "LCL", "AIR", "ROAD", "COU" ]
+        },
+        {
+            "item": "ANY",
+            "value": "Any",
+            "modes": [ "LSE", "FCL", "LCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU" ]
+        },
+        {
+            "item": "ASK",
+            "value": "Ask Client",
+            "modes": [ "LSE", "FCL", "AIR", "SEA", "ROAD", "RAIL", "COU" ]
+        },
+        {
+            "item": "WUP",
+            "value": "Wait for Pack/Unpack",
+            "modes": [ "FCL", "FTL", "SEA", "RAIL" ]
+        },
+        {
+            "item": "SDL",
+            "value": "Drop Container with Sideloader",
+            "modes": [ "FCL", "FTL", "SEA", "RAIL" ]
+        },
+        {
+            "item": "TRL",
+            "value": "Drop Trailer",
+            "modes": [ "FCL", "FTL", "SEA", "RAIL" ]
+        },
+        {
+            "item": "LOF",
+            "value": "Drop Container - Premise Supplies Lift",
+            "modes": [ "FCL", "FTL", "SEA", "RAIL" ]
+        }
+    ],
+    "TransportMode": [
+        {
+            "item": "AIR",
+            "value": "Air Freight",
+            "modes": [ "LSE", "FTL", "AIR", "ROAD", "COU" ]
+        },
+        {
+            "item": "SEA",
+            "value": "Sea Freight",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "ROAD", "COU", "LCL" ]
+        },
+        //{
+        //  "item": "FSA",
+        //  "value": "First by Sea then by Air Freight",
+        //  "modes": [ "LSE", "FTL", "AIR", "ROAD", "COU" ]
+        //},
+        //{
+        //  "item": "FAS",
+        //  "value": "First by Air then by Sea Freight",
+        //  "modes": [ "LSE", "FTL", "AIR", "ROAD", "COU" ]
+        //},
+        {
+            "item": "ROA",
+            "value": "Road Freight",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "ROAD", "COU", "LCL" ]
+        },
+        {
+            "item": "RAI",
+            "value": "Rail Freight",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "ROAD", "COU", "LCL" ]
+        },
+        {
+            "item": "COU",
+            "value": "Courier",
+            "modes": [ "LSE", "FTL", "AIR", "ROAD", "COU" ]
+        }
+    ],
+    "ServiceLevel": [
+        {
+            "item": "CYD",
+            "value": "CY/DOOR",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "D2D",
+            "value": "Door to Door",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "DEF",
+            "value": "Deferred",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "DIR",
+            "value": "Direct",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "STD",
+            "value": "Standard",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TSP",
+            "value": "Transhipment",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        }
+    ],
+    "PacksUnit": [
+        {
+            "item": "BAG",
+            "value": "Bag",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "BBG",
+            "value": "Bulk Bag",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "BBK",
+            "value": "Break Bulk",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "BLC",
+            "value": "Bale, Compressed",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "BLU",
+            "value": "Bale, Uncompressed",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "BND",
+            "value": "Bundle",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "BOT",
+            "value": "Bottle",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "BOX",
+            "value": "Box",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "BSK",
+            "value": "Basket",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CAS",
+            "value": "Case",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CNT",
+            "value": "Container",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "COI",
+            "value": "Coil",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CRD",
+            "value": "Cradle",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CRT",
+            "value": "Crate",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CTN",
+            "value": "Carton",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CYL",
+            "value": "Cylinder",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "DOZ",
+            "value": "Dozen",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "DRM",
+            "value": "Drum",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "ENV",
+            "value": "Envelope",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "GRS",
+            "value": "Gross",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "INN",
+            "value": "Inners",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "KEG",
+            "value": "Keg",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MIX",
+            "value": "Mix",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PAI",
+            "value": "Piece",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PKG",
+            "value": "Package",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PLA",
+            "value": "Plate",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PLT",
+            "value": "Pallet",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "REL",
+            "value": "Reel",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "RLL",
+            "value": "Roll",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "ROR",
+            "value": "Roll-on/roll-off",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SET",
+            "value": "SET",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SHT",
+            "value": "Sheet",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SKD",
+            "value": "Skid",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SPL",
+            "value": "Spool",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TOT",
+            "value": "Tote",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TUB",
+            "value": "Tube",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "UNT",
+            "value": "Unit",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "WGT",
+            "value": "Weight",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        }
+    ],
+    "ChargesApply": [
+        {
+            "item": "NON",
+            "value": "No Charges Showing",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SHW",
+            "value": "Show Collect Charges",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "AGR",
+            "value": "Show 'As Agreed' in the charges section",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "ALL",
+            "value": "Show All Charges - Prepaid & Collect",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PPD",
+            "value": "Show Prepaid Charges",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CCL",
+            "value": "Show Original 'As Agreed' & Copy with Collect Charges",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CPP",
+            "value": "Show Original 'As Agreed' & Copy with Prepaid Charges",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CAL",
+            "value": "Show Original 'As Agreed' & Copy with Prepaid & Collect Charges",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        }
+    ],
+    "WeightMeasure": [
+        {
+            "item": "DT",
+            "value": "Decitons",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "G",
+            "value": "Grams",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "HG",
+            "value": "Hectograms",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "KT",
+            "value": "Kilo Tonnes",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "KG",
+            "value": "Kilograms",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TL",
+            "value": "Long Tons (2240lb)",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MC",
+            "value": "Metric Carat",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MG",
+            "value": "Milligrams",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "OZ",
+            "value": "Ounces",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "OT",
+            "value": "Ounces Troy",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "LB",
+            "value": "Pounds",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "LT",
+            "value": "Pounds Troy",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TN",
+            "value": "Short Tons (2000 lb)",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "T",
+            "value": "Tonnes",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        }
+    ],
+    "VolumeMeasure": [
+        {
+            "item": "CC",
+            "value": "Cubic Centimeters",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "D3",
+            "value": "Cubic Decimeters",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CF",
+            "value": "Cubic Feet",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CI",
+            "value": "Cubic Inches",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "M3",
+            "value": "Cubic Meters",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CY",
+            "value": "Cubic Yards",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "GI",
+            "value": "Imperial Gallons",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "L",
+            "value": "Liter",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "ML",
+            "value": "Mega Liter",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TE",
+            "value": "Tea Chest",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "GA",
+            "value": "US Gallons",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        }
+    ],
+    "LengthWidthHeightMeasure": [
+        {
+            "item": "CM",
+            "value": "Centimeters",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FT",
+            "value": "Feet",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "IN",
+            "value": "Inches",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "M",
+            "value": "Meters",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MM",
+            "value": "Millimeters",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "YD",
+            "value": "Yards",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        }
+    ],
+    "INCOterm": [
+        {
+            "item": "EXW",
+            "value": "Ex Works",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FCA",
+            "value": "Free Carrier",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FAS",
+            "value": "Free Alongside Ship",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FOB",
+            "value": "Free On Board",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CFR",
+            "value": "Cost And Freight",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CIF",
+            "value": "Cost, Insurance And Freight",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CPT",
+            "value": "Carriage Paid To",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CIP",
+            "value": "Carriage and Insurance Paid To",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "DAT",
+            "value": "Delivered at Terminal",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "DAP",
+            "value": "Delivered at Place",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "DDP",
+            "value": "Delivered Duty Paid",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        }
+    ],
+    "Commodity": [
+        {
+            "item": "AFAT",
+            "value": "ANIMAL FAT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "AFLW",
+            "value": "ARTIFICIAL FLOWERS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "AFOD",
+            "value": "ANIMAL FODDER",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "AIRC",
+            "value": "AIRCRAFT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "ALUM",
+            "value": "ALUMINIUM",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "AMMN",
+            "value": "AMMUNITION",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "APRD",
+            "value": "ANIMAL PRODUCTS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "ARMS",
+            "value": "ARMS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "ASBE",
+            "value": "ASBESTOS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "ASH",
+            "value": "ASH",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "ATPT",
+            "value": "AUTO PARTS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "BEDD",
+            "value": "BEDDING",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "BLRS",
+            "value": "BOILERS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "BMTL",
+            "value": "BASE METALS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "BOAT",
+            "value": "BOATS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "BVRG",
+            "value": "BEVERAGE",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CBLS",
+            "value": "CABLES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CEME",
+            "value": "CEMENT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CERL",
+            "value": "CEREAL",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CFBR",
+            "value": "CROCHETED FABRICS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CHEM",
+            "value": "CHEMICALS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CHRC",
+            "value": "CHARCOAL",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CLCK",
+            "value": "CLOCKS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CLTH",
+            "value": "CLOTHING",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CNDL",
+            "value": "CANDLES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "COCO",
+            "value": "COCOA",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "COFF",
+            "value": "COFFEE",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "COIN",
+            "value": "COIN",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "COPR",
+            "value": "COPPER",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CORK",
+            "value": "CORK",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "COS",
+            "value": "COSMETICS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "COTN",
+            "value": "COTTON",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CRMC",
+            "value": "CERAMICS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CRPT",
+            "value": "CARPETS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CRST",
+            "value": "CRUSTACEANS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CUSH",
+            "value": "CUSHIONS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CUTL",
+            "value": "CUTLERY",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "DAIR",
+            "value": "DAIRY PRODUCE",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "DEXT",
+            "value": "DYEING EXTRACTS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "DYES",
+            "value": "DYES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "EEQP",
+            "value": "ELECTRICAL EQUIPMENT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "EFRT",
+            "value": "FRUIT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "EMBR",
+            "value": "EMBROIDERY",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "EMCH",
+            "value": "ELECTRICAL MACHINERY",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "EOIL",
+            "value": "ESSENTIAL OILS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "EXPL",
+            "value": "EXPLOSIVES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FBRC",
+            "value": "FABRIC",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FELT",
+            "value": "FELT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FIS",
+            "value": "FISH",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FLOU",
+            "value": "FLOUR",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FORK",
+            "value": "FORKS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FRSK",
+            "value": "FURSKINS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FRTL",
+            "value": "FERTILISERS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FTHR",
+            "value": "FEATHERS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FTWR",
+            "value": "FOOTWEAR",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FURN",
+            "value": "FURNITURE",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "GAME",
+            "value": "GAMES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "GEN",
+            "value": "General",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "GENL",
+            "value": "GENERAL",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "GLAS",
+            "value": "GLASS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "GLUE",
+            "value": "GLUE",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "HAIR",
+            "value": "HAIR",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "HAZ",
+            "value": "HAZARDOUS GOODS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "HDGR",
+            "value": "HEADGEAR",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "HNDB",
+            "value": "HANDBAGS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "HRNS",
+            "value": "HARNESSES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "IJEW",
+            "value": "IMITATION JEWELLERY",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "IRON",
+            "value": "IRON",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "KFBR",
+            "value": "KNITTED FABRICS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "LACE",
+            "value": "LACE",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "LAMP",
+            "value": "LAMPS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "LBRC",
+            "value": "LUBRICANT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "LEAD",
+            "value": "LEAD",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "LFIT",
+            "value": "LIGHTING FITTINGS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "LIME",
+            "value": "LIME",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "LIV",
+            "value": "LIVE ANIMALS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "LTHR",
+            "value": "LEATHER",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MACH",
+            "value": "MACHINERY",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MAL",
+            "value": "MALT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MAPP",
+            "value": "MECHANICAL APPLIANCES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MDIN",
+            "value": "MEDICAL INSTRUMENTS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MEAT",
+            "value": "MEAT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MFUE",
+            "value": "MINERAL FUEL",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MINL",
+            "value": "MINERALS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MNSC",
+            "value": "MANUSCRIPTS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MOIL",
+            "value": "MINERAL OILS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MSIN",
+            "value": "MUSICAL INSTRUMENTS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MT",
+            "value": "CONTAINERS EMPTY",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MTHZ",
+            "value": "CONTAINERS EMPTY - HAZARDOUS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MTSQ",
+            "value": "MECHANICAL EQUIPMENT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MTTR",
+            "value": "MATTRESSES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "MVEH",
+            "value": "AUTO - MOTOR VEHICLES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "NEWS",
+            "value": "NEWSPAPERS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "NICK",
+            "value": "NICKEL",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "NRCT",
+            "value": "NUCLEAR REACTOR",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "NUTS",
+            "value": "NUTS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "OCHM",
+            "value": "ORGANIC CHEMICALS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "ORE",
+            "value": "ORE",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PAIN",
+            "value": "PAINT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PAPR",
+            "value": "PAPER",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PHAE",
+            "value": "PHARMACEUTICALS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PHGD",
+            "value": "PHOTOGRAPHY GOODS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PLNT",
+            "value": "PLANTS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PLSH",
+            "value": "POLISH",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PLSR",
+            "value": "PLASTER",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PLST",
+            "value": "PLASTICS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PMTL",
+            "value": "PRECIOUS METALS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PRFM",
+            "value": "PERFUME",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PSTN",
+            "value": "PRECIOUS STONES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "PWAX",
+            "value": "PREPARED WAX",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "RCRP",
+            "value": "RIDING-CROPS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "RESI",
+            "value": "RESIN",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "RFXT",
+            "value": "RAILWAY FIXTURES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "RHDS",
+            "value": "RAW HIDES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "ROPE",
+            "value": "ROPE",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "RSKN",
+            "value": "RAW SKINS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "RUBB",
+            "value": "RUBBER",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SALT",
+            "value": "SALT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SDLS",
+            "value": "SADDLES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SEED",
+            "value": "SEEDS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SFRN",
+            "value": "STUFFED FURNISHINGS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SHIP",
+            "value": "SHIPS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SILK",
+            "value": "SILK",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SLAG",
+            "value": "SLAG",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SNDR",
+            "value": "SOUND RECORDERS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SOAP",
+            "value": "SOAP",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SPCR",
+            "value": "SPACECRAFT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SPIC",
+            "value": "SPICES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SPNS",
+            "value": "SPOONS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SPRT",
+            "value": "SPIRITS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "STEL",
+            "value": "STEEL PRODUCTS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "STON",
+            "value": "STONE",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "STRC",
+            "value": "STARCHES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "STRW",
+            "value": "STRAW",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "STST",
+            "value": "STEEL",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SUGR",
+            "value": "SUGAR",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "SULP",
+            "value": "SULPHUR",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TEA",
+            "value": "TEA",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TIN",
+            "value": "TIN",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TOBC",
+            "value": "TOBACCO",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TOOL",
+            "value": "TOOLS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TOYS",
+            "value": "TOYS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TPST",
+            "value": "TAPESTRIES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TREE",
+            "value": "TREES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TRIM",
+            "value": "TRIMMINGS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TSSU",
+            "value": "Tissue",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TXTL",
+            "value": "TEXTILES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "TXTR",
+            "value": "TANNING EXTRACTS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "UMBR",
+            "value": "UMBRELLAS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "VARN",
+            "value": "VARNISH",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "VFAT",
+            "value": "VEGETABLE FATS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "VGTB",
+            "value": "VEGETABLES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "VNGR",
+            "value": "VINEGAR",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "WADD",
+            "value": "WADDING",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "WART",
+            "value": "WORKS OF ART",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "WAXA",
+            "value": "ARTIFICIAL WAX",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "WAXD",
+            "value": "DENTAL WAX",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "WAXM",
+            "value": "MINERAL WAX",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "WDTR",
+            "value": "WASHING DETERGENT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "WHET",
+            "value": "WHEAT",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "WHIP",
+            "value": "WHIPS",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "WLKS",
+            "value": "WALKING-STICK",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "WOOD",
+            "value": "WOOD",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "WOOL",
+            "value": "WOOL",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "WTCH",
+            "value": "WATCHES",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "ZINC",
+            "value": "ZINC",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        }
+    ],
+    "PaymentTerm": [
+        {
+            "item": "PPD",
+            "value": "Prepaid",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "CLT",
+            "value": "Collect",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "C3P",
+            "value": "Collect 3rd Party",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        },
+        {
+            "item": "FCD",
+            "value": "Collect COD",
+            "modes": [ "LSE", "FCL", "FTL", "AIR", "SEA", "ROAD", "RAIL", "COU", "LCL" ]
+        }
+    ]
+}
